@@ -52,4 +52,4 @@ function limparCampos() {
     const imgTag = document.getElementById('imagemPersonagem');
     imgTag.src = "";
     imgTag.style.display = "none";
-}
+}  
